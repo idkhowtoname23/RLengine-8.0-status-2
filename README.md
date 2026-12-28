@@ -1,13 +1,14 @@
 # RLengine 8.0 — Status 2 (New Year Announcement)
 
 > **Updated:** December 28, 2026  
-> **Announcement:** Special New Year Gift — **RLengine 8.0 Demo Alpha**
+> **Announcement:** Special New Year Gift — **RLengine 8.0 Demo Alpha**  
+> **Release Date:** December 31, 2026
 
 ---
 
 ## New Year Gift
 
-As a **special New Year gift**, I am going to release a **demo alpha of RLengine 8.0** so everyone can try it early!
+As a **special New Year gift**, I am going to release a **demo alpha of RLengine 8.0 on December 31, 2026** so everyone can try it early!
 
 ---
 
